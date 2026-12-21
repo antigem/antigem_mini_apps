@@ -1,0 +1,8 @@
+{
+  "id": "com.anticode.ide",
+  "owner": "ZenithrixStudios",
+  "repo": "ZenithrixStudios/antigem-mini-apps",
+  "commit": "a20d60b8e43bb83b6698155f84105f873a68c403",
+  "package": "dist/com.anticode.ide-1.0.0.agapp",
+  "icon": "apps/anticode/icon.png"
+}
